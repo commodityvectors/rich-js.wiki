@@ -1,1 +1,4 @@
-Welcome to the richie-rich wiki!
+# Prototypes
+
+1. Number
+1. Object
